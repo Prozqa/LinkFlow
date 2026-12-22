@@ -42,6 +42,9 @@ For interactive testing use a separate test account with disposable profiles. Ve
 
 ## Delivery record
 
-**0.1.0, build 1** is the initial source distribution. It includes the menu bar app, optional per-profile OpenClaw support, isolated tests, build scripts and an illustrated routing example. Local verification passed 405 assertions, one self-addressed URL delivery, property list checks, an arm64 build, signature verification and the metadata check. The illustration uses fictional windows. It is not a recording of an installation.
+**0.1.0, build 1** is the initial source distribution. It includes the menu bar app, optional per-profile OpenClaw support, isolated tests, build scripts and an illustrated routing example with fictional windows.
+
+- [Published source](https://github.com/Prozqa/LinkFlow/commit/b972d4303b99c8330239c232d1e88c0ae3a41367) under MIT. All 31 GitHub files and modes matched the reviewed local tree. A fresh export passed 405 assertions, one self-addressed URL delivery, property list checks, an arm64 build, signature verification and the metadata check.
+- [GitHub Actions](https://github.com/Prozqa/LinkFlow/actions/runs/50944612023) passed the same checks on arm64 and x86_64 with Swift 6.3.3. [Both builds also passed](https://github.com/Prozqa/LinkFlow/actions/runs/50944734613) with the pinned checkout action updated to 7.0.1. This update changes only the GitHub workflow.
 
 A source checkout and an ad hoc local build are separate from a distributed app. Interactive validation of this build, Developer ID signing and notarization remain outstanding. There is no packaged release or deployed website for this revision.
