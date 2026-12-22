@@ -1,0 +1,29 @@
+name: Bug report
+description: Help reproduce a routing, setup or build problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use sample links and generic names like Window A and Window B.
+        [Report a possible security problem privately](https://github.com/Prozqa/LinkFlow/security/advisories/new).
+  - type: input
+    id: versions
+    attributes:
+      label: LinkFlow revision, macOS version and Chrome version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce this?
+      description: Include the source app and the order in which you selected the windows. Leave out personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect and what happened?
+      description: If relevant, mention the menu status, Automation setting and whether OpenClaw was enabled.
+    validations:
+      required: true

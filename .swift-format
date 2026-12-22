@@ -1,0 +1,7 @@
+{
+  "indentation" : { "spaces" : 4 },
+  "lineLength" : 106,
+  "maximumBlankLines" : 1,
+  "respectsExistingLineBreaks" : true,
+  "version" : 1
+}
